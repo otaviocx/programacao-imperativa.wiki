@@ -1,14 +1,14 @@
 # Programação Imperativa
-- Introdução a Programação Imperativa
-- Estruturas de Controle e Repetição
-- Funções
-- Vetores e matrizes
-- Strings
-- Estruturas de dados Heterogêneas
-- Recursividade
-- Ponteiros
-- Modularização
-- Ferramentas de apoio a programação
-- Árvores Binárias, Pesquisa Binária e Algoritmos de Ordenação
-- Alocação, realocação e liberação de memória dinamicamente
-- Manipulação de arquivos
+- [Introdução à Programação Imperativa](introducao)
+- [Estruturas de Controle e Repetição](controle-repeticao)
+- [Funções](funcoes)
+- [Vetores e matrizes](array)
+- [Strings](strings)
+- [Estruturas de dados Heterogêneas](struct-union-enum)
+- [Recursividade](recursividade)
+- [Ponteiros](ponteiros)
+- [Árvores Binárias, Pesquisa Binária e Algoritmos de Ordenação](ordenacao)
+- [Modularização](modularizacao)
+- [Ferramentas de apoio a programação](ferramentas)
+- [Alocação, realocação e liberação de memória dinamicamente](alocacao-dinamica)
+- [Manipulação de arquivos](arquivos)

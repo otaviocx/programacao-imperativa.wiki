@@ -1,5 +1,5 @@
 # Programação Imperativa
-- [Introdução à Programação Imperativa]
+- [[Introdução à Programação Imperativa]]
 - [Estruturas de Controle e Repetição]
 - [Funções](funcoes)
 - [Vetores e matrizes](array)

@@ -1,6 +1,6 @@
 # Programação Imperativa
-- [Introdução à Programação Imperativa](introducao)
-- [Estruturas de Controle e Repetição](controle-repeticao)
+- [Introdução à Programação Imperativa]
+- [Estruturas de Controle e Repetição]
 - [Funções](funcoes)
 - [Vetores e matrizes](array)
 - [Strings](strings)

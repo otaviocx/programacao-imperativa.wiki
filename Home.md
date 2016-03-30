@@ -1,6 +1,6 @@
 # Programação Imperativa
 - [[Introdução à Programação Imperativa]]
-- [[Estruturas de Controle e Repetição]]
+- [[Estruturas de Controle]]
 - [[Funções]]
 - [[Vetores e matrizes]]
 - [[Strings]]
